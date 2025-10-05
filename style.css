@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  font-family: "Andale Mono", AndaleMono, monospace;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* Header layout */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  position: relative;
+}
+
+/* Left navigation */
+.nav-left {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  transition: opacity 0.3s;
+}
+
+.nav-left a:hover {
+  opacity: 0.6;
+}
+
+/* Center logo */
+.logo-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo-center img {
+  height: 50px;
+  width: auto;
+}
+
+/* Right icon (Instagram) */
+.nav-right a {
+  color: #000;
+  font-size: 20px;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.nav-right a:hover {
+  opacity: 0.6;
+}
+
+footer {
+  background-color: rgb(255, 255, 255); /* Light gray background */
+  padding: 2rem 3rem; /* Add some padding */
+  text-align: center; /* Center the footer text */
+}
